@@ -1,4 +1,4 @@
-import heroBg from "/assets/imgs/hero.webp";
+import heroBg from "/assets/imgs/hero.jpg";
 
 function Hero() {
   return (

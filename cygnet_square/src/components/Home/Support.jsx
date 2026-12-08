@@ -77,10 +77,10 @@ function Support() {
             <div className="w-2 h-2 rounded-full bg-accent" />
             <div>
               <p className="text-sm font-medium text-base-dark leading-tight">
-                Supporting 100+ women
+                Empowering Women
               </p>
               <p className="text-[10px] text-base-mid tracking-wide mt-0.5">
-                Across communities
+                Creating pathways to opportunity
               </p>
             </div>
           </div>
