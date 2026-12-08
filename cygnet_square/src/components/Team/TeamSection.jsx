@@ -7,12 +7,14 @@ const team = [
     role: "Founder / Director",
     img: femaleimg,
     bio: "Building networks and resources so every woman has a seat at the table.",
+    desc: "Maryam is a visionary leader and passionate advocate for women’s empowerment and social inclusion, dedicated to bridging social gaps and creating meaningful opportunities for women. Inspired by her own life experiences, she established Cygnet Square Resources to help women access opportunities, overcome challenges, and receive the support they need to thrive. Through inclusive initiatives and community engagement, she envisions a society where every woman feels valued, supported, and empowered to reach her full potential.",
   },
   {
-    name: "Sherifat Ogede",
-    role: "Director",
+    name: "Oluwadamilola Aina",
+    role: "Director of Programs and Outreach",
     img: null,
     bio: "Designing culturally grounded programs that build lasting community capacity.",
+    desc: "Damilola is a seasoned professional committed to bridging social gaps and empowering underserved communities, particularly women. As Director of Programs and Outreach at Cygnet Square Resources, she leads inclusive initiatives and community engagement to expand access to support and opportunities.",
   },
 ];
 
@@ -36,34 +38,35 @@ function TeamSection() {
       </div>
 
       {/* Team */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-4xl mx-auto">
-        {team.map(({ name, role, img, bio }) => (
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        {team.map(({ name, role, img, bio, desc }) => (
           <div
             key={name}
-            className="flex gap-4 items-start bg-white rounded-xl border border-accent/15 p-4"
+            className="overflow-hidden bg-white rounded-xl border border-accent/15"
           >
             {/* Photo */}
-            <div className="shrink-0 w-20 h-20 sm:w-24 sm:h-24 rounded-lg overflow-hidden bg-accent/10 flex items-center justify-center">
+            <div className="h-108 w-full overflow-hidden bg-accent/10 flex items-center justify-center">
               {img ? (
                 <img
                   src={img}
                   alt={name}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-center"
                 />
               ) : (
-                <div className="flex h-24 w-24 items-center justify-center rounded-full bg-white/15 text-abyss">
+                <div className="flex h-28 w-28 items-center justify-center rounded-full bg-accent/10 text-abyss">
                   <UserRound className="w-11 h-11 stroke-[1.5]" />
                 </div>
               )}
             </div>
 
             {/* Content */}
-            <div className="min-w-0">
-              <p className="text-sm font-semibold text-abyss">{name}</p>
-              <p className="text-xs text-accent font-medium mb-2">{role}</p>
-              <p className="text-xs text-abyss/60 leading-relaxed mb-3">
-                {bio}
+            <div className="p-5 sm:p-6">
+              <h3 className="text-xl font-semibold text-abyss">{name}</h3>
+              <p className="text-sm text-accent font-medium mt-1 mb-4">
+                {role}
               </p>
+
+              <p className="text-sm text-abyss/70 leading-relaxed">{desc}</p>
             </div>
           </div>
         ))}

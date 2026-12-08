@@ -17,19 +17,19 @@ function Events() {
       tag: "Panel",
       bgColor: "bg-abyss",
       icon: Mic,
-      title: "Women Leading Change: Voices from the Community",
+      title: "Digital skills for new comer women",
       location: "Virtual Event",
       description:
-        "A candid conversation featuring BIPOC women leaders sharing stories of resilience, advocacy, and economic empowerment...",
+        "A panel discussion on the digital skills and online safety challenges faced by new comer women, and how to overcome them.",
     },
     {
       tag: "Networking",
       bgColor: "bg-gold",
       icon: Handshake,
-      title: "Community Mixer & Inclusive Networking Night",
+      title: "Women leading change: voices from the community",
       location: "Montreal, QC",
       description:
-        "An evening celebrating community connection — meet mentors, peers, and allies committed to inclusive growth...",
+        "A candid conversation featuring BIPOC women leaders sharing stories of resilience, advocacy, and economic empowerment...",
     },
   ];
 
@@ -102,14 +102,6 @@ function Events() {
 
                 <div className="p-4 group cursor-pointer transition-all duration-200 rounded-b-xl">
                   <div className="flex gap-3 items-start mb-3">
-                    <div className="bg-white transition-all duration-200 rounded-lg px-3 py-1.5 text-center min-w-[44px]">
-                      <p className="text-[9px] uppercase text-abyss tracking-wider m-0">
-                        Date
-                      </p>
-                      <p className="text-sm font-medium text-accent-dark  m-0 transition-colors duration-200">
-                        TBA
-                      </p>
-                    </div>
                     <div>
                       <h3 className="text-sm font-bold cormorant text-white leading-snug mb-1">
                         {title}
