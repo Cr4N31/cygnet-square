@@ -80,34 +80,6 @@ function Footer() {
             ))}
           </div>
         </div>
-
-        {/* Supported by */}
-        <div className="flex flex-col items-center md:items-end">
-          <p className="text-[11px] tracking-widest uppercase text-accent font-medium mb-4">
-            Supported by
-          </p>
-          <div className="flex flex-wrap justify-center gap-3 md:justify-end">
-            {supportItems.map((item) => (
-              <div
-                key={item.label}
-                className="flex flex-col items-center gap-2.5 px-3 py-2"
-              >
-                {/* Light plate behind the coat of arms so its dark linework
-                    and lighter shield details stay visible against bg-abyss */}
-                <div className="flex h-16 w-16 items-center justify-center  p-2 shadow-sm">
-                  <img
-                    src={item.logo}
-                    alt={item.label}
-                    className="h-full w-full object-contain"
-                  />
-                </div>
-                <span className="text-sm text-accent-light opacity-80 whitespace-nowrap">
-                  {item.label}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
 
       {/* Bottom bar */}
