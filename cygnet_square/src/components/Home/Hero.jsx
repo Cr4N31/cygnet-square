@@ -123,11 +123,12 @@ function Hero() {
       </div>
 
       {/* Hero image */}
-      <div className="relative z-10 w-full px-12">
+      {/* Hero image */}
+      <div className="relative z-10 w-full px-4 sm:px-8 md:px-12">
         <img
           src={heroBg}
           alt="Community gathering and support"
-          className="w-full h-[500px] rounded-3xl object-cover"
+          className="block w-full h-auto rounded-3xl"
           loading="eager"
           decoding="async"
         />

@@ -69,18 +69,12 @@ function NotTooOld() {
         </header>
 
         <div className="mt-10 h-64 overflow-hidden rounded-2xl sm:h-80 lg:h-[26rem]">
-          <picture>
-            <source
-              type="image/webp"
-              srcSet="https://plus.unsplash.com/premium_photo-1682434988522-0998b2b78e84?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-            />
-            <img
-              src="https://plus.unsplash.com/premium_photo-1682434988522-0998b2b78e84?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-              alt="Cygnet Square community"
-              className="h-full w-full object-cover"
-              decoding="async"
-            />
-          </picture>
+          <img
+            src="/assets/imgs/nottooold.jpeg"
+            alt="Cygnet Square community"
+            className="h-full w-full object-cover"
+            decoding="async"
+          />
         </div>
 
         <div className="mt-12 grid gap-5 md:grid-cols-2">

@@ -39,18 +39,18 @@ function TeamSection() {
 
       {/* Team */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-        {team.map(({ name, role, img, bio, desc }) => (
+        {team.map(({ name, role, img, desc }) => (
           <div
             key={name}
-            className="overflow-hidden bg-white rounded-xl border border-accent/15"
+            className="flex flex-col overflow-hidden bg-white rounded-xl border border-accent/15"
           >
-            {/* Photo */}
-            <div className="h-108 w-full overflow-hidden bg-accent/10 flex items-center justify-center">
+            {/* Photo (same aspect ratio for every card so content lines up) */}
+            <div className="aspect-[3/4] w-full overflow-hidden bg-accent/10 flex items-center justify-center">
               {img ? (
                 <img
                   src={img}
                   alt={name}
-                  className="w-full h-full object-cover object-center"
+                  className="w-full h-full object-cover object-top"
                 />
               ) : (
                 <div className="flex h-28 w-28 items-center justify-center rounded-full bg-accent/10 text-abyss">
