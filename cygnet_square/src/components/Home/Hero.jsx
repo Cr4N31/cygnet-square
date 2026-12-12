@@ -1,4 +1,4 @@
-import heroBg from "/assets/imgs/hero.jpg";
+import heroBg from "/assets/imgs/hero.jpeg";
 
 function Hero() {
   return (
@@ -123,14 +123,19 @@ function Hero() {
       </div>
 
       {/* Hero image */}
-      {/* Hero image */}
       <div className="relative z-10 w-full px-4 sm:px-8 md:px-12">
         <img
           src={heroBg}
           alt="Community gathering and support"
-          className="block w-full h-auto rounded-3xl"
+          className="relative block h-[260px] w-full object-contain sm:h-[360px] md:h-[460px] lg:h-[520px]"
           loading="eager"
           decoding="async"
+          style={{
+            WebkitMaskImage:
+              "linear-gradient(to right, transparent, #000 6%, #000 94%, transparent)",
+            maskImage:
+              "linear-gradient(to right, transparent, #000 6%, #000 94%, transparent)",
+          }}
         />
       </div>
 
